@@ -1,0 +1,188 @@
+
+:root {
+  --nen: #fdf6fa;
+  --the: #ffffff;
+  --chu: #3d3556;
+  --chu-phu: #7d7596;
+  --chinh: #7a67c0;
+  --chinh-dam: #5d4aa3;
+  --nhan: #f7c873;
+  --vien: rgba(93,74,163,.12);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 70px; }
+
+body {
+  margin: 0;
+  font-family: 'Be Vietnam Pro', Arial, sans-serif;
+  background: var(--nen);
+  color: var(--chu);
+  line-height: 1.6;
+}
+
+/* ===== Thanh điều hướng ===== */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--chinh-dam);
+}
+.topbar nav {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.topbar a {
+  color: #fff;
+  padding: 14px 14px;
+  text-decoration: none;
+  font-weight: 500;
+  border-bottom: 3px solid transparent;
+}
+.topbar a:hover,
+.topbar a:focus-visible {
+  border-bottom-color: var(--nhan);
+  outline: none;
+}
+
+/* ===== Bố cục chung ===== */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px 20px 40px;
+}
+.page-title {
+  text-align: center;
+  font-size: 2.4rem;
+  margin: 12px 0 28px;
+  color: var(--chinh-dam);
+}
+.card {
+  background: var(--the);
+  border: 1px solid var(--vien);
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 20px;
+}
+.card h2 {
+  margin: 0 0 14px;
+  font-size: 1.35rem;
+  padding-left: 12px;
+  border-left: 5px solid var(--nhan);
+}
+.card h3 { margin: 18px 0 6px; font-size: 1.05rem; }
+.card p { margin: 0 0 8px; }
+
+a { color: var(--chinh); }
+a:hover { color: var(--chinh-dam); }
+
+/* ===== Giới thiệu ===== */
+.intro {
+  display: flex;
+  gap: 28px;
+  align-items: center;
+}
+.intro img {
+  width: 220px;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+.links span { margin: 0 6px; color: var(--chu-phu); }
+
+/* ===== Hai cột ===== */
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+.two-col .card { margin-bottom: 20px; }
+ul { margin: 0; padding-left: 20px; }
+ul li { margin-bottom: 4px; }
+
+.tags { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.tags li {
+  background: rgba(255,255,255,.85);
+  color: var(--chinh-dam);
+  padding: 4px 14px;
+  border-radius: 999px;
+  font-weight: 500;
+  margin: 0;
+}
+
+/* ===== Thông tin cá nhân ===== */
+.info {
+  display: grid;
+  grid-template-columns: 170px 1fr;
+  gap: 8px 16px;
+  margin: 0;
+}
+.info dt { font-weight: 700; }
+.info dd { margin: 0; }
+
+/* ===== Bảng môn học ===== */
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--vien); }
+th { background: var(--chinh); color: #fff; }
+tbody tr:nth-child(even) { background: rgba(255,255,255,.55); }
+tbody tr:hover { background: rgba(255,255,255,.9); }
+
+/* ===== Form liên hệ ===== */
+form label { display: block; font-weight: 500; margin: 12px 0 4px; }
+input, textarea {
+  width: 100%;
+  padding: 10px 12px;
+  font: inherit;
+  border: 1px solid var(--vien);
+  border-radius: 8px;
+}
+input:focus, textarea:focus {
+  outline: 2px solid var(--chinh);
+  border-color: var(--chinh);
+}
+textarea { resize: vertical; }
+button {
+  margin-top: 16px;
+  background: var(--chinh);
+  color: #fff;
+  border: 0;
+  padding: 11px 24px;
+  font: inherit;
+  font-weight: 500;
+  border-radius: 8px;
+  cursor: pointer;
+}
+button:hover { background: var(--chinh-dam); }
+
+/* ===== Màu pastel xen kẽ cho từng khối ===== */
+.intro { background: #fde2ea; }
+.two-col .card:nth-child(1) { background: #daf3e6; }
+.two-col .card:nth-child(2) { background: #e6e0fa; }
+#thong-tin { background: #ffe9d6; }
+#mon-hoc { background: #dcecfb; }
+#lien-he { background: #fde2ea; }
+input, textarea { background: rgba(255,255,255,.9); }
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  padding: 20px;
+  color: var(--chu-phu);
+  font-size: 0.9rem;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 640px) {
+  .intro { flex-direction: column; text-align: center; }
+  .intro img { width: 180px; height: 220px; }
+  .two-col { grid-template-columns: 1fr; }
+  .info { grid-template-columns: 1fr; gap: 2px; }
+  .info dd { margin-bottom: 10px; }
+  .page-title { font-size: 1.8rem; }
+}
+

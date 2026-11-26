@@ -1,64 +1,120 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="vi">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hồ Sơ Sinh Viên</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+  <title>Hồ Sơ Sinh Viên - Phan Kiều Ngọc Anh</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&display=swap" rel="stylesheet">
 </head>
-
 <body>
 
-<header align ="center">
-    <main>
-     <h1>Hồ Sơ Sinh Viên</h1>
-      <nav>
-        <a href="https://github.com/nganhh02" target="_blank">GitHub Profile</a> |
-        <a href="" target="_blank">Facebook Profile</a>
-      </nav>
-    </main>
-</header>
+  <!-- Thanh điều hướng -->
+  <header class="topbar">
+    <nav>
+      <a href="#gioi-thieu">Giới thiệu</a>
+      <a href="#thong-tin">Thông tin</a>
+      <a href="#mon-hoc">Môn học</a>
+      <a href="#lien-he">Liên hệ</a>
+    </nav>
+  </header>
 
-<img src="https://i.pinimg.com/736x/44/4b/0e/444b0ef9c18833c80cf88a54c2a863fe.jpg" alt="My Photo" width="200" height="200" align="left" hspace="10">
+  <main class="container">
 
-<p>Giới thiệu ngắn</p>
-<p>Thông tin liên hệ
-    <ul>
-        <li>Email:nanh0210208@gamil.com <a href=""></a></li>
-        <li>Phone:0844228877 </li>
-    </ul>
-</p>
-<p>Sở thích</p>
-<p>Kỹ năng</p>
+    <h1 class="page-title">Hồ Sơ Sinh Viên</h1>
 
+    <!-- Giới thiệu -->
+    <section id="gioi-thieu" class="card intro">
+      <!-- Đổi "avatar.jpg" thành tên file ảnh của bạn -->
+      <img src="avatar.jpg" alt="My Photo" width="350" height="200" align="left" hspace="10">
+      <div>
+        <h2>Giới thiệu ngắn</h2>
+        <p>Xin chào, mình là Ngọc Anh, hiện tại là sinh viên năm nhất ngành Công nghệ thông tin ở Trường Đại học Sư phạm Thành phố Hồ Chí Minh.</p>
 
-<br clear="all">
-<section>
-    <h2>Thông tin cá nhân</h2>
-        <article>
-            <p><strong>Họ và tên: </strong>Phan Kiều Ngọc Anh</p>
-            <p><strong>Lớp:</strong> CNTT.B</p>
-            <p><strong>Mã số sinh viên:</strong> 52.01.104.008</p>
-        </article>
-</section>
+        <h3>Thông tin liên hệ</h3>
+        <p>
+          Email: <a href="mailto:nanh0210208@gmail.com">nanh0210208@gmail.com</a><br>
+          Điện thoại: 0844228877
+        </p>
 
-<h2 align="center">Danh sách môn học</h2>
-<div style="text-align: center;">
-<a href="Web-Designing">Web Designing</a>
-</div>
+        <p class="links">
+          <a href="https://github.com/" target="_blank" rel="noopener">GitHub Profile</a>
+          <span>|</span>
+          <a href="https://facebook.com/" target="_blank" rel="noopener">Facebook Profile</a>
+        </p>
+      </div>
+    </section>
 
+    <!-- Sở thích và kỹ năng -->
+    <div class="two-col">
+      <section class="card">
+        <h2>Sở thích</h2>
+        <ul>
+          <li>Chụp ảnh và đi du lịch</li>
+          <li>Nghe nhạc</li>
+          <li>Chơi thể thao</li>
+        </ul>
+      </section>
 
-<p align="center"><strong>Liên hệ với tôi</strong></p>
+      <section class="card">
+        <h2>Kỹ năng</h2>
+        <ul class="tags">
+          <li>HTML5</li>
+          <li>CSS3</li>
+          <li>C++</li>
+          <li>Làm việc nhóm</li>
+        </ul>
+      </section>
+    </div>
 
-<form align="center" action="mailto:5201104024@student.hcmue.edu.vn" method="post" enctype="text/plain">
-    <textarea align="center" name="message" rows="5" cols="50" placeholder="Nhập tin nhắn của bạn ở đây..."></textarea>
-        <button type="submit">Gửi</button>
-</form>
+    <!-- Thông tin cá nhân -->
+    <section id="thong-tin" class="card">
+      <h2>Thông tin cá nhân</h2>
+      <dl class="info">
+        <dt>Họ và tên</dt><dd>Phan Kiều Ngọc Anh</dd>
+        <dt>Lớp</dt><dd>CNTT.B</dd>
+        <dt>Mã số sinh viên</dt><dd>52.01.104.008</dd>
+      </dl>
+    </section>
 
-<footer align="center">
-    <p>&copy; Just doing my assignments, please do not contact me.</p>
-</footer>
+    <!-- Danh sách môn học -->
+    <section id="mon-hoc" class="card">
+      <h2>Danh sách môn học</h2>
+      <table>
+        <thead>
+          <tr><th>STT</th><th>Môn học</th><th>Ghi chú</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td><a href="Web-Designing">Web Designing</a></td><td>Thiết kế web với HTML5, CSS3</td></tr>
+          <tr><td>2</td><td>Lập trình C++</td><td>Mảng và sắp xếp</td></tr>
+          <tr><td>3</td><td>Toán rời rạc</td><td>Logic, tập hợp, phương pháp đếm</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Liên hệ -->
+    <section id="lien-he" class="card">
+      <h2>Liên hệ với tôi</h2>
+      <form onsubmit="event.preventDefault(); alert('Cảm ơn bạn! Tin nhắn đã được gửi.'); this.reset();">
+        <label for="ten">Họ tên</label>
+        <input type="text" id="ten" name="ten" placeholder="Nhập họ tên của bạn" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="ban@example.com" required>
+
+        <label for="tinnhan">Tin nhắn</label>
+        <textarea id="tinnhan" name="tinnhan" rows="4" placeholder="Nhập tin nhắn của bạn ở đây..." required></textarea>
+
+        <button type="submit">Gửi tin nhắn</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Phan Kiều Ngọc Anh - CNTT.B</p>
+  </footer>
 
 </body>
-
 </html>

@@ -132,5 +132,14 @@
     100%{ left:1300px; top:750px; transform:scaleX(-1);}
 }
 
+/* ===== DÁN ĐOẠN NÀY VÀO CUỐI FILE mystyle.css (giữ nguyên code cũ phía trên) ===== */
+
+/* Nền biển chuyển màu, không cần ảnh */
+body {
+    margin: 0;
+    min-height: 100vh;
+    overflow: hidden;                 /* tránh thanh cuộn khi cá bơi ra ngoài */
+    background: linear-gradient(to bottom, #8fd8f5 0%, #2a8fc9 50%, #0b3d6b 100%);
+}
 
 

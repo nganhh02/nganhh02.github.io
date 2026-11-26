@@ -1,0 +1,114 @@
+:root {
+  --nen: #fdf6fa;
+  --chu: #3d3556;
+  --phu: #7d7596;
+  --chinh: #7a67c0;
+  --dam: #5d4aa3;
+  --nhan: #f7c873;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: 'Be Vietnam Pro', Arial, sans-serif;
+  background: var(--nen);
+  color: var(--chu);
+  line-height: 1.6;
+}
+
+/* Đầu trang */
+header {
+  background: linear-gradient(135deg, #e6e0fa, #fde2ea);
+  text-align: center;
+  padding: 56px 20px 48px;
+  border-bottom: 4px solid var(--nhan);
+}
+header h1 { margin: 0 0 6px; font-size: 2.8rem; color: var(--dam); }
+header p { margin: 0; color: var(--phu); font-size: 1.1rem; }
+header .ten {
+  display: inline-block;
+  margin-top: 16px;
+  background: rgba(255,255,255,.8);
+  padding: 6px 18px;
+  border-radius: 999px;
+  font-weight: 500;
+  color: var(--dam);
+}
+
+main { max-width: 960px; margin: 0 auto; padding: 36px 20px 20px; }
+h2 {
+  font-size: 1.5rem;
+  margin: 36px 0 16px;
+  padding-left: 12px;
+  border-left: 5px solid var(--nhan);
+}
+
+/* Lưới thẻ */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 18px;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  padding: 22px;
+  border-radius: 14px;
+  text-decoration: none;
+  color: var(--chu);
+  border: 1px solid rgba(93,74,163,.12);
+  transition: transform .2s, box-shadow .2s;
+}
+.card:hover, .card:focus-visible {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(93,74,163,.18);
+  outline: none;
+}
+.card .icon { font-size: 2rem; }
+.card h3 { margin: 8px 0 4px; font-size: 1.15rem; }
+.card p { margin: 0 0 14px; color: var(--phu); font-size: .95rem; flex: 1; }
+.card .xem { font-weight: 700; color: var(--dam); }
+
+.c1 { background: #fde2ea; }
+.c2 { background: #daf3e6; }
+.c3 { background: #e6e0fa; }
+.c4 { background: #ffe9d6; }
+.c5 { background: #dcecfb; }
+
+footer { text-align: center; color: var(--phu); padding: 28px 20px 36px; font-size: .9rem; }
+
+@media (max-width: 600px) {
+  header h1 { font-size: 2rem; }
+}
+.chuong {
+  background: #fff;
+  border: 1px solid rgba(93,74,163,.15);
+  border-radius: 14px;
+  margin-bottom: 14px;
+  overflow: hidden;
+}
+.chuong summary {
+  cursor: pointer;
+  list-style: none;              /* bỏ mũi tên mặc định */
+  padding: 16px 20px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--dam);
+  background: #e6e0fa;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.chuong summary::-webkit-details-marker { display: none; }
+.chuong summary::after {
+  content: "▾";
+  transition: transform .2s;
+}
+.chuong[open] summary::after { transform: rotate(180deg); }
+.chuong .dem {
+  margin-left: auto;
+  margin-right: 12px;
+  font-weight: 400;
+  font-size: .9rem;
+  color: var(--phu);
+}
+.chuong .grid { padding: 18px; }
